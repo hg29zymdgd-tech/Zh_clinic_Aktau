@@ -1,0 +1,386 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Современная стоматология в Актау — 11 микрорайон, дом 27.">
+  <title>Вита-Дент — стоматология в Актау</title>
+  <style>
+    :root{--ink:#071b18;--muted:#b8cbc7;--bg:#06110f;--card:#0b2a25;--accent:#32f5c6;--accent2:#19cda8;--line:#1c5148}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:#ecfffa;background:radial-gradient(circle at 20% 0%,rgba(0,255,190,.10),transparent 28%),radial-gradient(circle at 85% 30%,rgba(130,0,255,.10),transparent 28%),linear-gradient(135deg,#04100e,#071c18 45%,#04100e);background-attachment:fixed}
+    a{text-decoration:none;color:inherit}.wrap{max-width:1180px;margin:auto;padding:0 24px}
+    header{position:fixed;top:0;left:0;right:0;z-index:20;background:rgba(4,18,16,.82);backdrop-filter:blur(18px);border-bottom:1px solid rgba(50,245,198,.20);box-shadow:0 8px 30px rgba(0,0,0,.25)}
+    nav{height:76px;display:flex;align-items:center;justify-content:space-between}.logo{font-weight:900;letter-spacing:-.04em;font-size:24px}.logo span{color:var(--accent)}
+    .navlinks{display:flex;gap:28px;color:#c4d9d5;font-size:14px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:14px 20px;border-radius:14px;font-weight:800;border:1px solid var(--line);background:#0c302a;color:#eafff9;border-color:#1c5148}.btn.primary{background:#0b332d;color:#fff;border-color:#32f5c6;box-shadow:0 0 18px rgba(50,245,198,.22)}
+    .hero{padding:150px 0 80px;min-height:760px;display:grid;grid-template-columns:1.05fr .95fr;gap:50px;align-items:center}
+    .eyebrow{display:inline-flex;padding:8px 12px;border:1px solid #cfe4df;border-radius:999px;background:#eef8f5;color:var(--accent2);font-size:13px;font-weight:800}
+    h1{font-size:clamp(48px,7vw,88px);line-height:.94;letter-spacing:-.065em;margin:22px 0}.hero p{font-size:19px;line-height:1.65;color:var(--muted);max-width:620px}
+    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.mini{display:flex;gap:24px;margin-top:30px;color:#53686c;font-size:13px}.mini b{display:block;color:var(--ink);font-size:18px;margin-bottom:3px}
+    .visual{position:relative;min-height:560px;border-radius:36px;overflow:hidden;background:radial-gradient(circle at 50% 50%,rgba(50,245,198,.14),transparent 38%),linear-gradient(145deg,#0b302a,#071c19 55%,#0b2925);box-shadow:0 30px 80px rgba(0,0,0,.45),0 0 45px rgba(50,245,198,.08)}
+    .tooth{position:absolute;width:270px;height:350px;left:50%;top:50%;transform:translate(-50%,-50%) rotate(8deg);border-radius:48% 52% 44% 46%;background:linear-gradient(145deg,#faffff,#cde8e2);box-shadow:inset -18px -20px 35px rgba(75,112,112,.12),0 30px 45px rgba(33,77,75,.12)}
+    .tooth:after{content:"";position:absolute;inset:45px 52px 40px;border:2px solid rgba(24,183,160,.14);border-radius:50%}
+    .badge{position:absolute;right:24px;top:24px;padding:13px 15px;border-radius:18px;background:rgba(9,38,33,.88);color:#eafff9;border:1px solid rgba(50,245,198,.25);backdrop-filter:blur(12px);font-size:13px;font-weight:800}
+    section{padding:90px 0;position:relative}.section-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:35px}.section-head h2{font-size:52px;letter-spacing:-.05em;margin:0}.section-head p{max-width:480px;color:#aac2bd;line-height:1.6}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:linear-gradient(145deg,rgba(11,48,41,.96),rgba(6,30,26,.96));border:1px solid rgba(50,245,198,.18);border-radius:24px;padding:28px;min-height:210px;box-shadow:0 12px 30px rgba(0,0,0,.25);transition:transform .28s ease,box-shadow .28s ease,border-color .28s ease}.num{color:var(--accent);font-weight:900}.card h3{font-size:24px;color:#f1fffb;margin:38px 0 10px}.card p{color:#aac2bd;line-height:1.55;margin:0}
+    .dark{background:linear-gradient(145deg,#0b302a,#051815);color:#fff;border-radius:36px;padding:70px;border:1px solid rgba(50,245,198,.16);box-shadow:0 25px 70px rgba(0,0,0,.35)}.dark p{color:#b6c5c7}.dark .card{background:rgba(10,44,38,.92);border-color:rgba(50,245,198,.16)}
+    .about{display:grid;grid-template-columns:.8fr 1.2fr;gap:50px;align-items:start}.about h2{font-size:52px;line-height:1;letter-spacing:-.05em;margin:0}.about-copy{font-size:18px;line-height:1.7;color:var(--muted)}
+    .contact{display:grid;grid-template-columns:1fr 1fr;gap:16px}.contactbox{padding:34px;border-radius:26px;background:#fff;border:1px solid var(--line)}.contactbox h3{margin-top:0;font-size:22px}.contactbox a{display:block;font-size:24px;font-weight:900;margin:10px 0;color:var(--accent2)}
+    footer{padding:30px 0 50px;color:#718185;font-size:13px}
+    .modal{position:fixed;inset:0;background:rgba(7,24,27,.55);display:none;align-items:center;justify-content:center;z-index:50;padding:20px}.modal.open{display:flex}.modalbox{background:#fff;border-radius:28px;padding:30px;max-width:470px;width:100%}.modalbox h3{font-size:30px;margin:0 0 8px}.modalbox p{color:var(--muted)}input,textarea{width:100%;padding:15px;border:1px solid var(--line);border-radius:13px;margin:7px 0 12px;font:inherit}textarea{min-height:90px}.close{float:right;border:0;background:#eef4f2;border-radius:50%;width:36px;height:36px;font-size:20px}
+
+    .booking-section{background:linear-gradient(135deg,#0f292d,#173d40);color:#fff;border-radius:36px;padding:70px}
+    .booking-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}
+    .booking-section h2{font-size:52px;line-height:1;letter-spacing:-.05em;margin:0 0 18px}
+    .booking-section p{color:#b9ccce;line-height:1.6}
+    .booking-form{background:#fff;color:var(--ink);padding:28px;border-radius:26px}
+    .booking-form label{display:block;font-weight:800;font-size:13px;margin:12px 0 5px}
+    .booking-form input,.booking-form select{width:100%;padding:14px;border:1px solid var(--line);border-radius:13px;font:inherit}
+    .times{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:8px}
+    .time-slot{padding:11px 6px;border:1px solid var(--line);background:#fff;border-radius:11px;cursor:pointer;font-weight:800}
+    .time-slot:hover:not(:disabled){transform:translateY(-2px);box-shadow:0 8px 18px rgba(18,55,57,.1)}
+    .time-slot.selected{background:var(--ink);color:#fff;border-color:var(--ink)}
+    .time-slot.booked{text-decoration:line-through;opacity:.42;cursor:not-allowed;background:#eef2f1}
+    .status{font-size:13px;margin:12px 0;min-height:20px}
+    .status.ok{color:#148d78}.status.err{color:#c0392b}
+    .points{counter-reset:point}
+    .point-card{counter-increment:point}
+
+    .card{position:relative;overflow:hidden}
+    .card:before{content:"";position:absolute;inset:-2px;border-radius:26px;padding:2px;background:linear-gradient(90deg,#ff2bd6,#7b2cff,#00d9ff,#20ff9b,#fff000,#ff7a00,#ff2bd6);background-size:300% 300%;opacity:0;transition:opacity .25s;animation:rainbow 4s linear infinite;z-index:0}
+    .card:after{content:"";position:absolute;inset:2px;border-radius:22px;background:linear-gradient(145deg,#0b3029,#061c18);z-index:0}
+    .card>*{position:relative;z-index:1}
+    .card:hover{transform:translateY(-8px) scale(1.025);border-color:transparent;box-shadow:0 0 22px rgba(0,255,190,.20),0 0 50px rgba(130,0,255,.13)}
+    .card:hover:before{opacity:1}
+    .btn{transition:transform .22s,box-shadow .22s,border-color .22s}
+    .btn:hover{transform:translateY(-3px);box-shadow:0 0 18px rgba(50,245,198,.30)}
+    .btn.primary:hover{border-color:#ff2bd6;box-shadow:0 0 18px #ff2bd6,0 0 35px rgba(0,220,255,.25)}
+    .eyebrow{background:rgba(15,55,48,.75);color:#54ffd4;border-color:rgba(50,245,198,.3);box-shadow:0 0 18px rgba(50,245,198,.12)}
+    .num{color:#54ffd4;text-shadow:0 0 12px rgba(50,245,198,.45)}
+    .mini{color:#9bb5b0}.mini b{color:#effffb}
+    .about-copy{color:#aac2bd}
+    .contactbox{background:linear-gradient(145deg,#0b3029,#061c18);border-color:rgba(50,245,198,.18);color:#effffb;box-shadow:0 12px 30px rgba(0,0,0,.25)}
+    .contactbox p{color:#aac2bd}
+    footer{color:#75908b}
+    .modalbox{background:#0b2a25;color:#effffb;border:1px solid rgba(50,245,198,.2);box-shadow:0 20px 80px rgba(0,0,0,.5)}
+    .modalbox p{color:#aac2bd}
+    .close{background:#123b34;color:#fff}
+    input,textarea{background:#071c18;color:#effffb;border-color:#1c5148}
+    input::placeholder,textarea::placeholder{color:#78958f}
+    .booking-form{background:linear-gradient(145deg,#0b3029,#061c18);color:#effffb;border:1px solid rgba(50,245,198,.18);box-shadow:0 20px 50px rgba(0,0,0,.28)}
+    .booking-form input,.booking-form select{background:#071c18;color:#effffb;border-color:#1c5148}
+    .time-slot{background:#09251f;color:#eafff9;border-color:#1c5148}
+    .time-slot.selected{background:#12a98b;color:#fff;box-shadow:0 0 18px rgba(50,245,198,.35)}
+    .time-slot.booked{background:#1a2825;color:#738782}
+    @keyframes rainbow{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
+
+    .point-card .num:before{content:counter(point,decimal-leading-zero)}
+    @media(max-width:850px){.booking-section{padding:35px}.booking-grid{grid-template-columns:1fr}.times{grid-template-columns:repeat(3,1fr)}}
+
+    @media(max-width:850px){.navlinks{display:none}.hero,.about,.contact{grid-template-columns:1fr}.hero{padding-top:120px}.visual{min-height:420px}.grid{grid-template-columns:1fr}.section-head{display:block}.section-head h2,.about h2{font-size:42px}.dark{padding:35px}.mini{gap:16px}}
+  
+    .bg-orb{position:fixed;width:260px;height:260px;border-radius:50%;filter:blur(80px);opacity:.13;pointer-events:none;z-index:-1;animation:floatOrb 9s ease-in-out infinite}
+    .orb1{background:#00ffc8;top:12%;left:-80px}
+    .orb2{background:#a100ff;bottom:5%;right:-80px;animation-delay:-4s}
+    @keyframes floatOrb{0%,100%{transform:translate(0,0)}50%{transform:translate(35px,-25px)}}
+
+  
+/* ===== Mobile + Laptop responsive improvements ===== */
+html{scroll-behavior:smooth;overflow-x:hidden}
+body{overflow-x:hidden}
+img{max-width:100%;height:auto}
+.wrap{width:min(1180px,calc(100% - 32px));margin:auto}
+@media (max-width: 900px){
+  .wrap{width:min(100% - 28px,720px)}
+  header .wrap{min-height:64px}
+  .navlinks{gap:12px;font-size:13px;overflow-x:auto;white-space:nowrap;scrollbar-width:none}
+  .navlinks::-webkit-scrollbar{display:none}
+  .hero{padding-top:115px}
+  .hero h1{font-size:clamp(42px,8vw,72px)}
+  .hero-grid,.grid,.booking-grid,.about-grid{grid-template-columns:1fr!important}
+  .hero-card{min-height:320px}
+  .dark,.booking-section{padding:42px 24px!important;border-radius:28px}
+  .section-head{display:block}
+  .section-head h2{margin-bottom:12px}
+}
+@media (max-width: 600px){
+  .wrap{width:calc(100% - 20px)}
+  header .wrap{flex-wrap:wrap;gap:8px;padding:8px 0}
+  .logo{font-size:18px}
+  .navlinks{order:3;width:100%;padding-bottom:5px}
+  .btn{min-height:46px;padding:12px 16px}
+  .hero{padding-top:125px;padding-bottom:55px}
+  .hero h1{font-size:43px;line-height:.98}
+  .hero p{font-size:15px}
+  .hero-actions{flex-direction:column;align-items:stretch}
+  .hero-actions .btn{text-align:center}
+  .hero-card{min-height:270px}
+  section{padding:58px 0}
+  .section-head h2{font-size:36px}
+  .card{min-height:0;padding:22px}
+  .dark,.booking-section{padding:28px 16px!important;border-radius:22px}
+  .dark h2,.booking-section h2{font-size:38px}
+  .booking-form{padding:18px!important;border-radius:20px}
+  .booking-form input,.booking-form select{font-size:16px;min-height:48px;box-sizing:border-box}
+  .times{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:8px!important}
+  .time-slot{min-height:48px;padding:10px 4px;font-size:14px;touch-action:manipulation}
+  .booking-form .btn{width:100%;font-size:16px}
+  .contact-grid{grid-template-columns:1fr!important}
+  .modalbox{width:calc(100% - 28px);box-sizing:border-box;padding:24px}
+}
+@media (min-width: 901px) and (max-width: 1200px){
+  .wrap{width:calc(100% - 48px)}
+  .grid{grid-template-columns:repeat(2,1fr)}
+}
+
+
+/* ===== Full device support: phone / tablet / laptop / desktop ===== */
+@media (min-width:601px) and (max-width:1024px){
+  .wrap{width:calc(100% - 40px)}
+  header .wrap{min-height:72px}
+  .navlinks{gap:16px}
+  .hero{padding-top:125px}
+  .hero-grid{grid-template-columns:1fr 1fr}
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .booking-grid{grid-template-columns:1fr 1fr}
+  .times{grid-template-columns:repeat(3,1fr)}
+  .card{min-height:220px}
+}
+@media (min-width:1025px){
+  .wrap{width:min(1200px,calc(100% - 56px))}
+  .hero-grid{grid-template-columns:1.05fr .95fr}
+  .grid{grid-template-columns:repeat(3,1fr)}
+  .booking-grid{grid-template-columns:1fr 1fr}
+}
+@media (min-width:1400px){
+  .wrap{width:min(1280px,calc(100% - 80px))}
+  .hero h1{font-size:clamp(64px,6vw,92px)}
+}
+
+</style>
+</head>
+<body><div class="bg-orb orb1"></div><div class="bg-orb orb2"></div>
+<header><div class="wrap"><nav>
+  <a class="logo" href="#">Вита<span>·</span>Дент</a>
+  <div class="navlinks"><a href="#services">Услуги</a><a href="#about">О клинике</a><a href="#contacts">Контакты</a></div>
+  <button class="btn primary" onclick="location.hash='booking'">Записаться</button>
+</nav></div></header>
+
+<main>
+<section class="wrap hero">
+  <div>
+    <span class="eyebrow">СТОМАТОЛОГИЯ · АКТАУ</span>
+    <h1>Улыбка,<br>которой хочется<br>делиться.</h1>
+    <p>Современный подход к стоматологии: аккуратно, понятно и с заботой о пациенте. Принимаем в 11 микрорайоне, дом 27.</p>
+    <div class="actions"><button class="btn primary" onclick="location.hash='booking'">Записаться на приём →</button><a class="btn" href="#services">Смотреть услуги</a></div>
+    <div class="mini"><div><b>11/27</b>адрес клиники</div><div><b>09:00–23:45</b>по данным справочника</div></div>
+  </div>
+  <div class="visual"><div class="badge">Современная стоматология</div><div class="tooth"></div></div>
+</section>
+
+<section id="services"><div class="wrap">
+  <div class="section-head"><h2>Услуги</h2><p>Главное — подобрать подходящее лечение после консультации врача. Не обещаем лишнего: сначала диагностика, затем понятный план.</p></div>
+  <div class="grid points">
+    <article class="card point-card"><span class="num"></span><h3>Лечение зубов</h3><p>Кариес, восстановление и другие стоматологические проблемы.</p></article>
+    <article class="card point-card"><span class="num"></span><h3>Профилактика</h3><p>Осмотр и профессиональный уход для поддержания здоровья зубов и дёсен.</p></article>
+    <article class="card point-card"><span class="num"></span><h3>Эстетика</h3><p>Решения для внешнего вида улыбки после оценки состояния зубов.</p></article>
+    <article class="card point-card"><span class="num"></span><h3>Консультация</h3><p>Первичная беседа и составление понятного плана дальнейших действий.</p></article>
+    <article class="card point-card"><span class="num"></span><h3>Диагностика</h3><p>Оценка состояния полости рта перед выбором лечения.</p></article>
+    <article class="card point-card"><span class="num"></span><h3>Уход за дёснами</h3><p>Профилактические рекомендации и профессиональная оценка.</p></article>
+    <article class="card point-card"><span class="num"></span><h3>Восстановление</h3><p>Восстановление формы и функции зубов после повреждений.</p></article>
+    <article class="card point-card"><span class="num"></span><h3>Гигиена</h3><p>Профессиональный уход и рекомендации для домашней гигиены.</p></article>
+    <article class="card point-card"><span class="num"></span><h3>Детский приём</h3><p>Спокойное знакомство ребёнка с кабинетом и врачом.</p></article>
+    <article class="card point-card"><span class="num"></span><h3>План лечения</h3><p>Понятное объяснение вариантов после осмотра.</p></article>
+    <article class="card point-card"><span class="num"></span><h3>Повторный приём</h3><p>Контроль результата и дальнейшие рекомендации врача.</p></article>
+    <article class="card point-card"><span class="num"></span><h3>Профилактический осмотр</h3><p>Регулярный контроль помогает вовремя заметить изменения.</p></article>
+    <article class="card point-card"><span class="num"></span><h3>Чистка</h3><p>Профессиональная гигиена по показаниям после оценки состояния.</p></article>
+    <article class="card point-card"><span class="num"></span><h3>Чувствительность</h3><p>Обсуждение причин дискомфорта и возможных решений.</p></article>
+    <article class="card point-card"><span class="num"></span><h3>Срочная консультация</h3><p>Поможем определить дальнейшие действия при внезапной проблеме.</p></article>
+    <article class="card point-card"><span class="num"></span><h3>Советы по уходу</h3><p>Индивидуальные рекомендации после осмотра.</p></article>
+    <article class="card point-card"><span class="num"></span><h3>Удобная запись</h3><p>Выбор даты и времени прямо на сайте.</p></article>
+    <article class="card point-card"><span class="num"></span><h3>Онлайн-расписание</h3><p>Занятые слоты автоматически отмечаются в системе.</p></article>
+    <article class="card point-card"><span class="num"></span><h3>Подтверждение записи</h3><p>Данные записи сохраняются в Firebase Realtime Database.</p></article>
+  </div>
+</div></section>
+
+<section id="about"><div class="wrap about">
+  <h2>Меньше стресса.<br>Больше доверия.</h2>
+  <div class="about-copy"><p>Мы сделали этот сайт в стиле современной медицинской клиники: чистая типографика, мягкие цвета, крупные акценты и понятные действия.</p><p>Перед лечением врач должен провести осмотр и объяснить варианты. Информация на сайте не заменяет медицинскую консультацию.</p></div>
+</div></section>
+
+<section><div class="wrap dark">
+  <div class="section-head"><h2>Почему удобно</h2><p>Всё важное — в одном месте.</p></div>
+  <div class="grid">
+    <article class="card"><span class="num">A</span><h3>Понятно</h3><p>Без перегруженных медицинских терминов — только то, что нужно пациенту.</p></article>
+    <article class="card"><span class="num">B</span><h3>Быстро</h3><p>Кнопка записи всегда рядом, а контакты легко найти с телефона.</p></article>
+    <article class="card"><span class="num">C</span><h3>Адаптивно</h3><p>Сайт одинаково удобно выглядит на смартфоне, планшете и компьютере.</p></article>
+  </div>
+</div></section>
+
+
+<section id="booking"><div class="wrap">
+  <div class="booking-section">
+    <div class="booking-grid">
+      <div>
+        <span class="eyebrow">ОНЛАЙН-ЗАПИСЬ</span>
+        <h2>Выберите дату и время.</h2>
+        <p>Свободные слоты доступны для выбора. После записи выбранное время сохраняется в Firebase и становится зачёркнутым для других посетителей.</p>
+        <p><b>Адрес:</b> Актау, 11 микрорайон, дом 27</p>
+      </div>
+      <div class="booking-form">
+        <form id="bookingForm">
+          <label for="bookingDate">Дата</label>
+          <input id="bookingDate" type="date" required>
+          <label>Время</label>
+          <div class="times" id="times"></div>
+          <input id="selectedTime" type="hidden" required>
+          <label for="patientName">Имя</label>
+          <input id="patientName" required placeholder="Ваше имя">
+          <label for="patientPhone">Телефон</label>
+          <input id="patientPhone" required type="tel" placeholder="+7 ___ ___ __ __">
+          <div id="bookingStatus" class="status"></div>
+          <button class="btn primary" type="submit">Забронировать время →</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<section id="contacts"><div class="wrap">
+  <div class="section-head"><h2>Контакты</h2><p>Актау · 11 микрорайон · дом 27</p></div>
+  <div class="contact">
+    <div class="contactbox"><h3>Адрес</h3><p><b>Актау, 11 микрорайон, дом 27</b></p><p>Без карты и геолокации.</p></div>
+    <div class="contactbox"><h3>Телефон</h3><a href="tel:+77292434306">+7 (7292) 43-43-06</a><p>Номер найден в открытых справочниках; перед публикацией лучше подтвердить актуальность.</p></div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">© 2026 Вита-Дент · Актау · 11 микрорайон, 27</div></footer>
+
+<div class="modal" id="modal" onclick="if(event.target===this)closeModal()">
+  <div class="modalbox">
+    <button class="close" onclick="closeModal()">×</button>
+    <h3>Онлайн-запись</h3>
+    <p>Выберите дату и свободное время ниже.</p>
+    <a class="btn primary" href="#booking" onclick="closeModal()">Перейти к записи →</a>
+  </div>
+</div>
+<script>
+function openModal(){document.getElementById('modal').classList.add('open')}
+function closeModal(){document.getElementById('modal').classList.remove('open')}
+</script>
+
+<script type="module">
+import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
+import { getDatabase, ref, get, set, onValue } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-database.js";
+
+/*
+  ВСТАВЬ СЮДА firebaseConfig из:
+  Firebase Console → Project settings → Your apps → Web app.
+*/
+const firebaseConfig = {
+  apiKey: "AIzaSyD60hfurr68V0BIjkxPoyAMO7TojSzIr34",
+  authDomain: "dental-clinic-aktau.firebaseapp.com",
+  databaseURL: "https://dental-clinic-aktau-default-rtdb.firebaseio.com",
+  projectId: "dental-clinic-aktau",
+  storageBucket: "dental-clinic-aktau.firebasestorage.app",
+  messagingSenderId: "885474175313",
+  appId: "1:885474175313:web:481bc1ccb1c9a4fb4a0b70"
+};
+
+const app = initializeApp(firebaseConfig);
+const db = getDatabase(app);
+
+const timeList = ["09:00","10:00","11:00","12:00","13:00","14:00","15:00","16:00","17:00","18:00","19:00","20:00"];
+const dateInput = document.getElementById("bookingDate");
+const timesEl = document.getElementById("times");
+const selectedTime = document.getElementById("selectedTime");
+const statusEl = document.getElementById("bookingStatus");
+
+const today = new Date();
+const yyyy = today.getFullYear();
+const mm = String(today.getMonth()+1).padStart(2,"0");
+const dd = String(today.getDate()).padStart(2,"0");
+dateInput.min = `${yyyy}-${mm}-${dd}`;
+dateInput.value = `${yyyy}-${mm}-${dd}`;
+
+function setStatus(text, type="") {
+  statusEl.textContent = text;
+  statusEl.className = "status " + type;
+}
+
+function renderTimes(booked={}) {
+  timesEl.innerHTML = "";
+  selectedTime.value = "";
+  timeList.forEach(time => {
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "time-slot";
+    btn.textContent = time;
+    if (booked[time]) {
+      btn.classList.add("booked");
+      btn.disabled = true;
+    } else {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".time-slot").forEach(x => x.classList.remove("selected"));
+        btn.classList.add("selected");
+        selectedTime.value = time;
+        setStatus("");
+      });
+    }
+    timesEl.appendChild(btn);
+  });
+}
+
+function listenForBookings() {
+  const date = dateInput.value;
+  if (!date) return;
+  onValue(ref(db, "appointments/" + date), snapshot => {
+    renderTimes(snapshot.val() || {});
+  });
+}
+
+dateInput.addEventListener("change", listenForBookings);
+listenForBookings();
+
+document.getElementById("bookingForm").addEventListener("submit", async (e) => {
+  e.preventDefault();
+  const date = dateInput.value;
+  const time = selectedTime.value;
+  const name = document.getElementById("patientName").value.trim();
+  const phone = document.getElementById("patientPhone").value.trim();
+
+  if (!time) {
+    setStatus("Сначала выберите свободное время.", "err");
+    return;
+  }
+
+  const bookingRef = ref(db, `appointments/${date}/${time}`);
+  setStatus("Проверяем свободно ли время…");
+
+  try {
+    const snapshot = await get(bookingRef);
+    if (snapshot.exists()) {
+      setStatus("Это время уже занято. Выберите другое.", "err");
+      listenForBookings();
+      return;
+    }
+
+    await set(bookingRef, {
+      name,
+      phone,
+      createdAt: new Date().toISOString()
+    });
+
+    setStatus("Готово! Запись сохранена.", "ok");
+    e.target.reset();
+    dateInput.value = date;
+    listenForBookings();
+  } catch (error) {
+    console.error(error);
+    setStatus("Не удалось сохранить запись. Проверьте настройки Firebase.", "err");
+  }
+});
+</script>
+
+</body>
+</html>
